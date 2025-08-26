@@ -1,0 +1,30 @@
+/************      Como reproduzir o ambiente virtual Python      ************/
+
+# Criar o ambiente virtual
+python -m venv venv
+
+#permitir execução de scripts
+Set-ExecutionPolicy RemoteSigned -Scope CurrentUser
+
+# Ativar o ambiente virtual:
+venv\Scripts\activate
+
+#mudar para a diretoria certa
+cd documentos
+
+# Instalar dependências Python
+pip install -r requirements.txt
+
+
+/************      Como instalar a biblioteca HElib      ************/
+
+#siga as instruções:
+https://github.com/homenc/HElib
+
+/************      Como correr os executáveis criados      ************/
+
+# No Linux/macOS:
+./nome_do_executavel
+
+# No Windows (cmd ou PowerShell):
+nome_do_executavel.exe
